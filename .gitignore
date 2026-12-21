@@ -25,3 +25,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# Local code graph caches (Graft / Graphify): regenerable, never committed.
+/graft/
+graphify-out/
